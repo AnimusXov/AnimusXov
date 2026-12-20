@@ -18,4 +18,3 @@ I'm a full stack developer, mostly Java and Spring Boot on the back end and Reac
 | [github-repositories-api](https://github.com/AnimusXov/github-repositories-api) | Lists a GitHub user's repositories and their branches | Java, Spring Boot |
 | [StudentManagement](https://github.com/AnimusXov/StudentManagement) | CRUD API for student records | Java, Spring Boot, PostgreSQL |
 | [task-management-tool](https://github.com/AnimusXov/task-management-tool) | Task API with JWT login | Node.js, Express, MongoDB |
-| [PZ_2020_NST_3](https://github.com/AnimusXov/PZ_2020_NST_3) | Task manager for a factory, from university (2020) | Java, JavaFX, Hibernate |
